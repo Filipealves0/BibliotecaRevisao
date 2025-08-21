@@ -7,6 +7,11 @@ public class Livro {
     private String autor;
     private Boolean emprestado;
 
+    public Livro(Integer ID, String titulo, String autor) {
+        this.ID = ID;
+        this.titulo = titulo;
+        this.autor = autor;
+    }
 
     public Integer getID() {
         return ID;

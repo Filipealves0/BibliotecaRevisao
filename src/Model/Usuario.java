@@ -6,6 +6,12 @@ public class Usuario {
     private String Nome;
     private String Email;
 
+    public Usuario(Integer Id, String nome, String email) {
+        this.Id = Id;
+        this.Nome = nome;
+        this.Email = email;
+    }
+
 
     public int getId() {
         return Id;
