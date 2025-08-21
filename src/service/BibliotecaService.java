@@ -18,4 +18,25 @@ public class BibliotecaService {
     public void CadastrarUsuario(Usuario usuario){
         usuarios.add(usuario);
     }
+
+    public void RemoverUsuario(Usuario usuario){
+        usuarios.remove(usuario);
+    }
+
+    public void RemoverLivro(Livro livro){
+        livros.remove(livro);
+    }
+
+    public List<Livro> getLivros(){
+        return livros;
+    }
+
+    public List<Usuario> getUsuarios(){
+        return usuarios;
+    }
+
+
+
+    
+
 }
